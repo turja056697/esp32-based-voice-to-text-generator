@@ -1,17 +1,10 @@
-# KiCad project settings (local machine)
+# KiCad temporary and local files
 *.kicad_prl
-
-# Backup files
+*.lck
 *.bak
 *~
-
-# Autosave files
-*.kicad_sch.lck
-*.kicad_pcb.lck
-
-# Local temporary files
 *.tmp
-.DS_Store
 
-# Exported temporary files
-*.log
+# Operating system files
+.DS_Store
+Thumbs.db
